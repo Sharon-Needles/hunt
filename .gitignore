@@ -1,0 +1,51 @@
+# Hunt output directories
+hunts/
+*.timestamp
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor temp files
+.vscode/
+.idea/
+*.sublime-*
+
+# System logs
+*.log
+*.pid
+
+# Credentials (should never be committed)
+.env
+*.key
+*.pem
+credentials*
+secrets*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build artifacts
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# Test outputs (if running locally)
+test_out/
+test_results/
+.pytest_cache/
+
+# Sensitive data
+submitted_findings.txt
+api_keys.env
+
+# Backup files
+*.bak
+*.orig
